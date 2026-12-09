@@ -8,7 +8,8 @@ import { MaskMark } from './Wordmark'
 
 // Vite replaces __APP_VERSION__ at build time; under vitest the define isn't
 // applied, so fall back to a placeholder to render gracefully.
-const appVersion = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'dev'
+const appVersion =
+  typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__.replace(/\.0$/, '') : 'dev'
 
 /** App shell: one centred column, safe-area aware, no horizontal overflow at 320px. */
 export function Layout({ children }: { children: ReactNode }) {
@@ -36,9 +37,7 @@ export function Layout({ children }: { children: ReactNode }) {
           )}
         </header>
         <main className="flex flex-1 flex-col">{children}</main>
-        <footer className="mt-6 text-center text-xs text-muted select-none">
-          {t('common.appName')} v{appVersion}
-        </footer>
+        <footer className="mt-6 text-center text-xs text-muted select-none">v{appVersion}</footer>
       </div>
     </div>
   )

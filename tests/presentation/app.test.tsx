@@ -12,6 +12,6 @@ describe('App router', () => {
   it('renders a footer with the app version label', () => {
     renderWithProviders(<App />)
     // Under vitest the Vite define is not applied, so the fallback 'dev' shows.
-    expect(screen.getByText(/Impostor v(dev|\d+\.\d+\.\d+)/)).toBeInTheDocument()
+    expect(screen.getByText(/^v(dev|\d+\.\d+(\.\d+)?)$/)).toBeInTheDocument()
   })
 })
