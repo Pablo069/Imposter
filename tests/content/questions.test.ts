@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { categoryIds } from '../../src/content/categories'
+import { categoryData, categoryIds } from '../../src/content/categories'
 import { questionData } from '../../src/content/questions'
 import type { LocaleCode } from '../../src/domain/game/types'
 
@@ -35,4 +35,18 @@ describe('bundled questions', () => {
       })
     })
   }
+
+  it('covers every English word with unique, non-empty word-specific questions', () => {
+    const byWord = questionData.en.byWord ?? {}
+    const expectedWords = categoryIds.flatMap((id) =>
+      (categoryData[id]?.en ?? []).map((entry) => entry.word),
+    )
+    expect(Object.keys(byWord).sort()).toEqual([...new Set(expectedWords)].sort())
+    for (const word of expectedWords) {
+      const questions = byWord[word]!
+      expect(questions.length).toBeGreaterThanOrEqual(2)
+      expect(new Set(questions).size).toBe(questions.length)
+      for (const q of questions) expect(q.trim().length).toBeGreaterThan(0)
+    }
+  })
 })

@@ -1,4 +1,5 @@
 import type { QuestionSet } from '../../domain/content/types'
+import { enByWord } from './enByWord'
 
 export const en: QuestionSet = {
   generic: [
@@ -95,4 +96,5 @@ export const en: QuestionSet = {
       'Is it more of a family or a friends thing?',
     ],
   },
+  byWord: enByWord,
 }

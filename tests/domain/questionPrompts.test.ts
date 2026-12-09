@@ -6,6 +6,7 @@ import { mulberry32 } from '../helpers/mulberry32'
 const set: QuestionSet = {
   generic: ['G1', 'G2'],
   byCategory: { food: ['F1', 'G1'], animals: ['A1'] },
+  byWord: { Pizza: ['W1', 'G1'] },
 }
 
 describe('questionPool', () => {
@@ -17,8 +18,13 @@ describe('questionPool', () => {
     expect(questionPool(set, ['food'], 'food')).toEqual(['G1', 'G2', 'F1'])
   })
 
-  it('falls back to generic questions when the category has none', () => {
-    expect(questionPool(set, ['places'], 'places')).toEqual(['G1', 'G2'])
+  it('adds word-specific questions without duplicates when available', () => {
+    expect(questionPool(set, ['food', 'animals'], 'food', 'Pizza')).toEqual(['W1', 'G1', 'G2'])
+    expect(questionPool(set, ['food'], 'food', 'Pizza')).toEqual(['W1', 'G1', 'G2', 'F1'])
+  })
+
+  it('falls back to generic questions when the category or word has none', () => {
+    expect(questionPool(set, ['places'], 'places', 'Unknown')).toEqual(['G1', 'G2'])
   })
 })
 

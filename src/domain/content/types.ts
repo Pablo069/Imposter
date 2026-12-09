@@ -6,10 +6,11 @@ export interface WordEntry {
   hints: string[]
 }
 
-/** Conversation starters for one language: some fit any word, others only one category. */
+/** Conversation starters for one language: some fit any word, others a category or a specific word. */
 export interface QuestionSet {
   generic: string[]
   byCategory: Record<string, string[]>
+  byWord?: Record<string, string[]>
 }
 
 export type QuestionData = Record<LocaleCode, QuestionSet>

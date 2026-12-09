@@ -10,9 +10,11 @@ export function questionPool(
   set: QuestionSet,
   selectedCategoryIds: string[],
   wordCategoryId: string,
+  word?: string,
 ): string[] {
   const specific = selectedCategoryIds.length === 1 ? (set.byCategory[wordCategoryId] ?? []) : []
-  return [...new Set([...set.generic, ...specific])]
+  const forWord = word ? (set.byWord?.[word] ?? []) : []
+  return [...new Set([...forWord, ...set.generic, ...specific])]
 }
 
 /** Picks an unused question; once all have been asked, starts over without repeating the last one. */

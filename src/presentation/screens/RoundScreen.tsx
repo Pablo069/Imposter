@@ -151,6 +151,7 @@ export function RoundScreen({ rng = Math.random }: RoundScreenProps) {
             questionData[config.locale] ?? questionData.en,
             config.categoryIds,
             assignment.categoryId,
+            assignment.word,
           )}
           players={alive}
           rng={rng}
