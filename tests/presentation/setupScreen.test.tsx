@@ -149,6 +149,20 @@ describe('SetupScreen', () => {
     expect(saved.maxRandomImpostors).toBe(2)
   })
 
+  it('saves the question prompts setting, off by default', () => {
+    setup()
+    fillPlayer(0, 'Ana')
+    fillPlayer(1, 'Ben')
+    fillPlayer(2, 'Cleo')
+    openSettings()
+    const toggle = screen.getByRole('switch', { name: /question prompts/i })
+    expect(toggle).not.toBeChecked()
+    fireEvent.click(toggle)
+    fireEvent.click(screen.getByRole('button', { name: /start game/i }))
+    const saved = JSON.parse(window.localStorage.getItem('impostor.config') ?? '{}')
+    expect(saved.questionPrompts).toBe(true)
+  })
+
   it('renders chips for the new categories', () => {
     setup()
     openSettings()

@@ -83,6 +83,7 @@ export function SetupScreen() {
   const [differentCluePerImpostor, setDifferentCluePerImpostor] = useState(
     () => saved?.differentCluePerImpostor ?? false,
   )
+  const [questionPrompts, setQuestionPrompts] = useState(() => saved?.questionPrompts ?? false)
   const [selectedCategories, setSelectedCategories] = useState<string[]>(() =>
     saved?.categoryIds && saved.categoryIds.length > 0 ? saved.categoryIds : [...categoryIds],
   )
@@ -210,6 +211,7 @@ export function SetupScreen() {
       differentCluePerImpostor: differentClueDisabled ? false : differentCluePerImpostor,
       categoryIds: selectedCategories,
       locale,
+      questionPrompts,
     }
     const result = validateConfig(config)
     if (!result.ok) {
@@ -416,6 +418,11 @@ export function SetupScreen() {
               </select>
             </div>
 
+            <Toggle
+              label={t('setup.questionPrompts')}
+              checked={questionPrompts}
+              onChange={setQuestionPrompts}
+            />
             <Toggle label={t('setup.audio')} checked={!muted} onChange={toggleMuted} />
           </Card>
         </div>

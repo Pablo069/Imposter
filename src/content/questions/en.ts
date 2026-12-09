@@ -1,0 +1,98 @@
+import type { QuestionSet } from '../../domain/content/types'
+
+export const en: QuestionSet = {
+  generic: [
+    'Where would you most likely come across it?',
+    'What colour do you picture when you think of it?',
+    'Is it more for kids or for adults?',
+    'How does it make you feel?',
+    'What does it remind you of?',
+    'Would you find it more in a city or in the countryside?',
+    'What sound do you link to it?',
+    'Who in this group would like it the most?',
+    'Describe it in one word.',
+    'Rate it from 1 to 10.',
+    'Would your grandparents know it?',
+    'Is it more of a summer or a winter thing?',
+    'What smell do you associate with it?',
+    'When did you last come across it?',
+    'Would you post a photo of it?',
+    'Is it something you do, use or see every week?',
+    'Would you take it to a desert island?',
+    'Which famous person would you link to it?',
+  ],
+  byCategory: {
+    home: [
+      'Which room of the house would it be in?',
+      'Would you take it with you when moving house?',
+      'Do you use it every day?',
+      'Would you lend it to a neighbour?',
+    ],
+    food: [
+      'Sweet or savoury?',
+      'At what time of day would you have it?',
+      'Is it eaten hot or cold?',
+      'Would you cook it yourself?',
+    ],
+    animals: [
+      'Would you have it as a pet?',
+      'What does it eat?',
+      'Where does it live?',
+      'Would you be scared to run into one?',
+    ],
+    music: [
+      'Would you dance to it?',
+      'Where would you hear it?',
+      'Is it loud or soft?',
+      'Would you play it at a party?',
+    ],
+    places: [
+      'Would you go there on holiday?',
+      'Who would you go there with?',
+      'Would you go by day or by night?',
+      'What would you wear to go there?',
+    ],
+    cinema: [
+      'Would you watch it with kids?',
+      'Does it make you laugh or scare you?',
+      'Would you watch it again?',
+      'Is it old or recent?',
+    ],
+    nature: [
+      'Can you touch it?',
+      'Which season does it remind you of?',
+      'Is it big or small?',
+      'Would you find it near the sea?',
+    ],
+    transport: [
+      'How fast does it go?',
+      'How many people fit in it?',
+      'Would you take it to get to work?',
+      'Is it noisy?',
+    ],
+    sports: [
+      'Would you rather play it or watch it?',
+      'Is it played alone or in a team?',
+      'Indoors or outdoors?',
+      'Do you need special gear for it?',
+    ],
+    jobs: [
+      'Would you like to do it?',
+      'Do they wear a uniform?',
+      'Do they work at night?',
+      'Do you have to study a lot for it?',
+    ],
+    clothes: [
+      'When would you wear it?',
+      'Does it keep you warm?',
+      'Would you wear it to a wedding?',
+      'Who in this group would wear it?',
+    ],
+    festivities: [
+      'How would you celebrate it?',
+      'What would you eat that day?',
+      'Do you dress up for it?',
+      'Is it more of a family or a friends thing?',
+    ],
+  },
+}

@@ -4,7 +4,8 @@ import { renderWithProviders } from '../helpers/renderWithProviders'
 import { RoundScreen } from '../../src/presentation/screens/RoundScreen'
 import { useGame } from '../../src/presentation/state/useGame'
 import type { GameState } from '../../src/presentation/state/gameReducer'
-import type { Assignment } from '../../src/domain/game/types'
+import type { Assignment, GameConfig } from '../../src/domain/game/types'
+import { questionData } from '../../src/content/questions'
 
 const starterLine = (re: RegExp) => (_: string, el: Element | null) =>
   el?.tagName === 'P' && re.test(el.textContent ?? '')
@@ -101,5 +102,40 @@ describe('RoundScreen', () => {
     expect(guessButton).toBeInTheDocument()
     fireEvent.click(guessButton)
     expect(screen.getByTestId('screen')).toHaveTextContent('guess')
+  })
+
+  describe('question prompts', () => {
+    const config: GameConfig = {
+      players: ['Ana', 'Ben', 'Cleo'],
+      impostorCount: 1,
+      randomImpostors: false,
+      impostorSeesClue: false,
+      impostorsSeeEachOther: false,
+      differentCluePerImpostor: false,
+      categoryIds: ['places', 'food'],
+      locale: 'en',
+      questionPrompts: true,
+    }
+
+    it('stays hidden when the setting is off', () => {
+      renderWithProviders(<RoundScreen rng={() => 0} />, {
+        initialState: { ...state, config: { ...config, questionPrompts: false } },
+      })
+      expect(screen.queryByRole('button', { name: /need a question/i })).not.toBeInTheDocument()
+    })
+
+    it('names an alive player and a question, then moves on to someone else', () => {
+      renderWithProviders(<RoundScreen rng={() => 0} />, {
+        initialState: { ...state, config, eliminatedIds: ['p0'] },
+      })
+      fireEvent.click(screen.getByRole('button', { name: /need a question/i }))
+      // rng=0 skips the eliminated Ana and asks Ben the first generic question.
+      expect(screen.getByText('Ask Ben:')).toBeInTheDocument()
+      expect(screen.getByText(questionData.en.generic[0]!)).toBeInTheDocument()
+
+      fireEvent.click(screen.getByRole('button', { name: /next question/i }))
+      expect(screen.getByText('Ask Cleo:')).toBeInTheDocument()
+      expect(screen.getByText(questionData.en.generic[1]!)).toBeInTheDocument()
+    })
   })
 })

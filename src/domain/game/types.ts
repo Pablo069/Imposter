@@ -10,6 +10,7 @@ export interface GameConfig {
   differentCluePerImpostor: boolean // each impostor gets a distinct hint of the word
   categoryIds: string[]
   locale: LocaleCode
+  questionPrompts?: boolean // the round screen suggests who to ask and what; unset means off
 }
 
 export interface Player {

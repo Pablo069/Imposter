@@ -1,0 +1,98 @@
+import type { QuestionSet } from '../../domain/content/types'
+
+export const es: QuestionSet = {
+  generic: [
+    '¿Dónde es más probable que te lo encuentres?',
+    '¿Qué color te viene a la cabeza al pensar en ello?',
+    '¿Es más para niños o para adultos?',
+    '¿Cómo te hace sentir?',
+    '¿Qué te recuerda?',
+    '¿Lo encontrarías más en la ciudad o en el campo?',
+    '¿Qué sonido relacionas con ello?',
+    '¿A quién de este grupo le gustaría más?',
+    'Descríbelo en una palabra.',
+    'Puntúalo del 1 al 10.',
+    '¿Lo conocerían tus abuelos?',
+    '¿Es más de verano o de invierno?',
+    '¿Qué olor asocias con ello?',
+    '¿Cuándo fue la última vez que te lo encontraste?',
+    '¿Subirías una foto de ello a redes?',
+    '¿Es algo que haces, usas o ves cada semana?',
+    '¿Te lo llevarías a una isla desierta?',
+    '¿Qué famoso relacionarías con ello?',
+  ],
+  byCategory: {
+    home: [
+      '¿En qué habitación de la casa estaría?',
+      '¿Te lo llevarías en una mudanza?',
+      '¿Lo usas cada día?',
+      '¿Se lo prestarías a un vecino?',
+    ],
+    food: [
+      '¿Dulce o salado?',
+      '¿A qué hora del día lo tomarías?',
+      '¿Se come frío o caliente?',
+      '¿Lo cocinarías tú?',
+    ],
+    animals: [
+      '¿Lo tendrías de mascota?',
+      '¿Qué come?',
+      '¿Dónde vive?',
+      '¿Te daría miedo encontrártelo?',
+    ],
+    music: [
+      '¿Lo bailarías?',
+      '¿Dónde lo escucharías?',
+      '¿Suena fuerte o suave?',
+      '¿Lo pondrías en una fiesta?',
+    ],
+    places: [
+      '¿Irías allí de vacaciones?',
+      '¿Con quién irías?',
+      '¿Irías de día o de noche?',
+      '¿Qué ropa llevarías para ir?',
+    ],
+    cinema: [
+      '¿Lo verías con niños?',
+      '¿Te hace reír o te da miedo?',
+      '¿Lo volverías a ver?',
+      '¿Es antiguo o reciente?',
+    ],
+    nature: [
+      '¿Se puede tocar?',
+      '¿Qué estación del año te recuerda?',
+      '¿Es grande o pequeño?',
+      '¿Lo encontrarías cerca del mar?',
+    ],
+    transport: [
+      '¿Qué velocidad alcanza?',
+      '¿Cuántas personas caben?',
+      '¿Lo cogerías para ir a trabajar?',
+      '¿Hace ruido?',
+    ],
+    sports: [
+      '¿Prefieres practicarlo o verlo?',
+      '¿Se juega solo o en equipo?',
+      '¿Bajo techo o al aire libre?',
+      '¿Hace falta equipo especial?',
+    ],
+    jobs: [
+      '¿Te gustaría dedicarte a ello?',
+      '¿Llevan uniforme?',
+      '¿Trabajan de noche?',
+      '¿Hay que estudiar mucho para ello?',
+    ],
+    clothes: [
+      '¿Cuándo te lo pondrías?',
+      '¿Abriga?',
+      '¿Te lo pondrías para una boda?',
+      '¿Quién de este grupo se lo pondría?',
+    ],
+    festivities: [
+      '¿Cómo lo celebrarías?',
+      '¿Qué comerías ese día?',
+      '¿Te disfrazas o te arreglas para ello?',
+      '¿Es más de familia o de amigos?',
+    ],
+  },
+}

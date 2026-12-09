@@ -1,0 +1,98 @@
+import type { QuestionSet } from '../../domain/content/types'
+
+export const eu: QuestionSet = {
+  generic: [
+    'Non topatuko zenuke seguruenik?',
+    'Zein kolore datorkizu burura horretan pentsatzean?',
+    'Haurrentzat ala helduentzat da gehiago?',
+    'Nola sentiarazten zaitu?',
+    'Zer gogorarazten dizu?',
+    'Hirian ala landan aurkituko zenuke gehiago?',
+    'Zein soinu lotzen duzu horrekin?',
+    'Talde honetako nori gustatuko litzaioke gehien?',
+    'Deskribatu hitz bakar batean.',
+    'Eman 1etik 10erako puntuazioa.',
+    'Zure aitona-amonek ezagutuko lukete?',
+    'Udakoa ala negukoa da gehiago?',
+    'Zein usain lotzen duzu horrekin?',
+    'Noiz topatu zenuen azkeneko aldiz?',
+    'Horren argazki bat igoko zenuke sare sozialetara?',
+    'Astero egiten, erabiltzen edo ikusten duzun zerbait da?',
+    'Uharte bakarti batera eramango zenuke?',
+    'Zein pertsona ospetsurekin lotuko zenuke?',
+  ],
+  byCategory: {
+    home: [
+      'Etxeko zein gelatan egongo litzateke?',
+      'Etxez aldatzean eramango zenuke?',
+      'Egunero erabiltzen duzu?',
+      'Bizilagun bati utziko zenioke?',
+    ],
+    food: [
+      'Gozoa ala gazia?',
+      'Eguneko zein ordutan hartuko zenuke?',
+      'Hotza ala beroa jaten da?',
+      'Zuk zeuk prestatuko zenuke?',
+    ],
+    animals: [
+      'Maskota gisa izango zenuke?',
+      'Zer jaten du?',
+      'Non bizi da?',
+      'Beldurra emango lizuke topatzeak?',
+    ],
+    music: [
+      'Dantzatuko zenuke?',
+      'Non entzungo zenuke?',
+      'Ozena ala leuna da?',
+      'Festa batean jarriko zenuke?',
+    ],
+    places: [
+      'Oporretan joango zinateke hara?',
+      'Norekin joango zinateke?',
+      'Egunez ala gauez joango zinateke?',
+      'Zer arropa eramango zenuke hara joateko?',
+    ],
+    cinema: [
+      'Haurrekin ikusiko zenuke?',
+      'Barre eragiten dizu ala beldurra ematen dizu?',
+      'Berriro ikusiko zenuke?',
+      'Zaharra ala berria da?',
+    ],
+    nature: [
+      'Ukitu daiteke?',
+      'Urteko zein sasoi gogorarazten dizu?',
+      'Handia ala txikia da?',
+      'Itsasotik gertu aurkituko zenuke?',
+    ],
+    transport: [
+      'Zein abiadura hartzen du?',
+      'Zenbat lagun sartzen dira?',
+      'Lanera joateko hartuko zenuke?',
+      'Zarata egiten du?',
+    ],
+    sports: [
+      'Nahiago duzu egin ala ikusi?',
+      'Bakarka ala taldean jokatzen da?',
+      'Barruan ala kanpoan?',
+      'Ekipamendu berezia behar da?',
+    ],
+    jobs: [
+      'Horretan lan egitea gustatuko litzaizuke?',
+      'Uniformea eramaten dute?',
+      'Gauez lan egiten dute?',
+      'Asko ikasi behar da horretarako?',
+    ],
+    clothes: [
+      'Noiz jantziko zenuke?',
+      'Beroa ematen du?',
+      'Ezkontza batera jantziko zenuke?',
+      'Talde honetako nork jantziko luke?',
+    ],
+    festivities: [
+      'Nola ospatuko zenuke?',
+      'Zer jango zenuke egun horretan?',
+      'Mozorrotu edo dotoretu egiten zara horretarako?',
+      'Familiakoa ala lagunena da gehiago?',
+    ],
+  },
+}

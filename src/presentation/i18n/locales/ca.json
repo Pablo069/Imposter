@@ -44,7 +44,8 @@
     "summaryCategories_one": "{{count}} categoria",
     "summaryCategories_other": "{{count}} categories",
     "needsTwoImpostors": "Només si hi pot haver 2 impostors",
-    "needsClue": "Activa primer la pista"
+    "needsClue": "Activa primer la pista",
+    "questionPrompts": "Suggerir preguntes"
   },
   "categories": {
     "home": "Casa",
@@ -86,7 +87,11 @@
     "peekConfirm": "Ets {{name}}?",
     "peekYes": "Sí, sóc jo",
     "peekCancel": "Cancel·lar",
-    "peekDone": "Fet"
+    "peekDone": "Fet",
+    "askQuestion": "Necessiteu una pregunta?",
+    "nextQuestion": "Una altra pregunta",
+    "askPlayer": "Pregunta-li a {{name}}:",
+    "questionHint": "Us heu quedat sense idees? Deixa que l'app triï a qui preguntar i què."
   },
   "guess": {
     "title": "Endevina la paraula",

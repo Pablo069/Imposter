@@ -44,7 +44,8 @@
     "summaryCategories_one": "{{count}} categoría",
     "summaryCategories_other": "{{count}} categorías",
     "needsTwoImpostors": "Solo si puede haber 2 impostores",
-    "needsClue": "Activa antes la pista"
+    "needsClue": "Activa antes la pista",
+    "questionPrompts": "Sugerir preguntas"
   },
   "categories": {
     "home": "Casa",
@@ -86,7 +87,11 @@
     "peekConfirm": "¿Eres {{name}}?",
     "peekYes": "Sí, soy yo",
     "peekCancel": "Cancelar",
-    "peekDone": "Listo"
+    "peekDone": "Listo",
+    "askQuestion": "¿Necesitáis una pregunta?",
+    "nextQuestion": "Otra pregunta",
+    "askPlayer": "Pregúntale a {{name}}:",
+    "questionHint": "¿Os habéis quedado sin ideas? Deja que la app elija a quién preguntar y qué."
   },
   "guess": {
     "title": "Adivina la palabra",

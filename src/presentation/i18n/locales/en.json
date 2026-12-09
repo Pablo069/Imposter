@@ -44,7 +44,8 @@
     "summaryCategories_one": "{{count}} category",
     "summaryCategories_other": "{{count}} categories",
     "needsTwoImpostors": "Only when there can be 2 impostors",
-    "needsClue": "Turn on the clue first"
+    "needsClue": "Turn on the clue first",
+    "questionPrompts": "Question prompts"
   },
   "categories": {
     "home": "Home",
@@ -86,7 +87,11 @@
     "peekConfirm": "Are you {{name}}?",
     "peekYes": "Yes, it's me",
     "peekCancel": "Cancel",
-    "peekDone": "Done"
+    "peekDone": "Done",
+    "askQuestion": "Need a question?",
+    "nextQuestion": "Next question",
+    "askPlayer": "Ask {{name}}:",
+    "questionHint": "Stuck for something to say? Let the app pick who answers and what."
   },
   "guess": {
     "title": "Guess the word",

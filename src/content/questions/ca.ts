@@ -1,0 +1,93 @@
+import type { QuestionSet } from '../../domain/content/types'
+
+export const ca: QuestionSet = {
+  generic: [
+    "On és més probable que t'ho trobis?",
+    'Quin color et ve al cap quan hi penses?',
+    'És més per a nens o per a adults?',
+    'Com et fa sentir?',
+    'Què et recorda?',
+    'Ho trobaries més a la ciutat o al camp?',
+    'Quin so hi relaciones?',
+    "A qui d'aquest grup li agradaria més?",
+    'Descriu-ho en una paraula.',
+    "Puntua-ho de l'1 al 10.",
+    'Ho coneixerien els teus avis?',
+    "És més d'estiu o d'hivern?",
+    'Quina olor hi associes?',
+    "Quan va ser l'última vegada que t'ho vas trobar?",
+    'En penjaries una foto a les xarxes?',
+    'És una cosa que fas, fas servir o veus cada setmana?',
+    "T'ho emportaries a una illa deserta?",
+    'Quin famós hi relacionaries?',
+  ],
+  byCategory: {
+    home: [
+      'A quina habitació de la casa seria?',
+      "T'ho emportaries en una mudança?",
+      'Ho fas servir cada dia?',
+      'Ho deixaries a un veí?',
+    ],
+    food: [
+      'Dolç o salat?',
+      'A quina hora del dia ho menjaries?',
+      'Es menja fred o calent?',
+      'Ho cuinaries tu?',
+    ],
+    animals: ['El tindries de mascota?', 'Què menja?', 'On viu?', "Et faria por trobar-te'l?"],
+    music: [
+      'Ho ballaries?',
+      'On ho escoltaries?',
+      'Sona fort o suau?',
+      'Ho posaries en una festa?',
+    ],
+    places: [
+      'Hi aniries de vacances?',
+      'Amb qui hi aniries?',
+      'Hi aniries de dia o de nit?',
+      'Quina roba portaries per anar-hi?',
+    ],
+    cinema: [
+      'Ho veuries amb nens?',
+      'Et fa riure o et fa por?',
+      'Ho tornaries a veure?',
+      'És antic o recent?',
+    ],
+    nature: [
+      'Es pot tocar?',
+      "Quina estació de l'any et recorda?",
+      'És gran o petit?',
+      'Ho trobaries a prop del mar?',
+    ],
+    transport: [
+      'Quina velocitat agafa?',
+      'Quantes persones hi caben?',
+      "L'agafaries per anar a treballar?",
+      'Fa soroll?',
+    ],
+    sports: [
+      'Prefereixes practicar-lo o mirar-lo?',
+      'Es juga sol o en equip?',
+      "A cobert o a l'aire lliure?",
+      'Cal un equip especial?',
+    ],
+    jobs: [
+      "T'agradaria dedicar-t'hi?",
+      'Porten uniforme?',
+      'Treballen de nit?',
+      'Cal estudiar molt per fer-ho?',
+    ],
+    clothes: [
+      "Quan t'ho posaries?",
+      'Abriga?',
+      "T'ho posaries per anar a un casament?",
+      "Qui d'aquest grup s'ho posaria?",
+    ],
+    festivities: [
+      'Com ho celebraries?',
+      'Què menjaries aquell dia?',
+      "Et disfresses o t'arregles per a l'ocasió?",
+      "És més de família o d'amics?",
+    ],
+  },
+}

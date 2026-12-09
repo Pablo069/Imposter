@@ -1,0 +1,88 @@
+import type { QuestionSet } from '../../domain/content/types'
+
+export const gl: QuestionSet = {
+  generic: [
+    'Onde é máis probable que o atopes?',
+    'Que cor che vén á cabeza ao pensar niso?',
+    'É máis para nenos ou para adultos?',
+    'Como che fai sentir?',
+    'Que che lembra?',
+    'Atoparíalo máis na cidade ou no campo?',
+    'Que son relacionas con iso?',
+    'A quen deste grupo lle gustaría máis?',
+    'Descríbeo nunha palabra.',
+    'Puntúao do 1 ao 10.',
+    'Coñeceríano os teus avós?',
+    'É máis de verán ou de inverno?',
+    'Que cheiro asocias con iso?',
+    'Cando foi a última vez que o atopaches?',
+    'Subirías unha foto diso ás redes?',
+    'É algo que fas, usas ou ves cada semana?',
+    'Levaríalo a unha illa deserta?',
+    'Que famoso relacionarías con iso?',
+  ],
+  byCategory: {
+    home: [
+      'En que cuarto da casa estaría?',
+      'Levaríalo nunha mudanza?',
+      'Úsalo todos os días?',
+      'Deixaríasllo a un veciño?',
+    ],
+    food: [
+      'Doce ou salgado?',
+      'A que hora do día o tomarías?',
+      'Cómese frío ou quente?',
+      'Cociñaríalo ti?',
+    ],
+    animals: ['Teríalo de mascota?', 'Que come?', 'Onde vive?', 'Daríache medo atopalo?'],
+    music: ['Bailaríalo?', 'Onde o escoitarías?', 'Soa forte ou suave?', 'Poríalo nunha festa?'],
+    places: [
+      'Irías alí de vacacións?',
+      'Con quen irías?',
+      'Irías de día ou de noite?',
+      'Que roupa levarías para ir?',
+    ],
+    cinema: [
+      'Veríalo con nenos?',
+      'Faiche rir ou dáche medo?',
+      'Volveríalo ver?',
+      'É antigo ou recente?',
+    ],
+    nature: [
+      'Pódese tocar?',
+      'Que estación do ano che lembra?',
+      'É grande ou pequeno?',
+      'Atoparíalo preto do mar?',
+    ],
+    transport: [
+      'Que velocidade colle?',
+      'Cantas persoas caben?',
+      'Colleríalo para ir traballar?',
+      'Fai ruído?',
+    ],
+    sports: [
+      'Prefires practicalo ou velo?',
+      'Xógase só ou en equipo?',
+      'Baixo teito ou ao aire libre?',
+      'Precisas equipamento especial?',
+    ],
+    jobs: [
+      'Gustaríache dedicarte a iso?',
+      'Levan uniforme?',
+      'Traballan de noite?',
+      'Hai que estudar moito para iso?',
+    ],
+    clothes: [
+      'Cando o levarías posto?',
+      'Abriga?',
+      'Levaríalo a unha voda?',
+      'Quen deste grupo o levaría?',
+    ],
+    festivities: [
+      'Como o celebrarías?',
+      'Que comerías ese día?',
+      'Disfrázaste ou arránxaste para iso?',
+      'É máis de familia ou de amigos?',
+    ],
+  },
+}

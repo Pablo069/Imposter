@@ -44,7 +44,8 @@
     "summaryCategories_one": "{{count}} kategoria",
     "summaryCategories_other": "{{count}} kategoria",
     "needsTwoImpostors": "2 inpostore egon badaitezke bakarrik",
-    "needsClue": "Lehenik aktibatu pista"
+    "needsClue": "Lehenik aktibatu pista",
+    "questionPrompts": "Galderak proposatu"
   },
   "categories": {
     "home": "Etxea",
@@ -86,7 +87,11 @@
     "peekConfirm": "{{name}} zara?",
     "peekYes": "Bai, ni naiz",
     "peekCancel": "Utzi",
-    "peekDone": "Eginda"
+    "peekDone": "Eginda",
+    "askQuestion": "Galdera bat behar duzue?",
+    "nextQuestion": "Beste galdera bat",
+    "askPlayer": "Galdetu {{name}}(r)i:",
+    "questionHint": "Ideiarik gabe geratu zarete? Utzi aplikazioari nori eta zer galdetu aukeratzen."
   },
   "guess": {
     "title": "Asmatu hitza",

@@ -9,6 +9,9 @@ import { Toggle } from '../components/Toggle'
 import { DebateTimer, TENSE_FROM_SECONDS } from '../components/DebateTimer'
 import { PeekCard } from '../components/PeekCard'
 import { RulesSheet } from '../components/RulesSheet'
+import { QuestionPrompt } from '../components/QuestionPrompt'
+import { questionData } from '../../content/questions'
+import { questionPool } from '../../domain/game/questionPrompts'
 import type { Rng } from '../../domain/game/types'
 import { drawByStreaks } from '../../domain/game/streakRotation'
 import { loadOpenerStreaks } from '../state/openerStreaks'
@@ -140,6 +143,19 @@ export function RoundScreen({ rng = Math.random }: RoundScreenProps) {
           {t('rules.open')}
         </Button>
       </div>
+
+      {config?.questionPrompts && (
+        <QuestionPrompt
+          key={`${assignment.word}:${round}`}
+          questions={questionPool(
+            questionData[config.locale] ?? questionData.en,
+            config.categoryIds,
+            assignment.categoryId,
+          )}
+          players={alive}
+          rng={rng}
+        />
+      )}
 
       <Card className="flex flex-col gap-2 p-4">
         <DebateTimer
