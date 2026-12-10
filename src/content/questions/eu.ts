@@ -94,5 +94,23 @@ export const eu: QuestionSet = {
       'Mozorrotu edo dotoretu egiten zara horretarako?',
       'Familiakoa ala lagunena da gehiago?',
     ],
+    moroccan_cuisine: [
+      'Gozoa ala gazia?',
+      'Plater bakar batetik partekatzen da?',
+      'Eguneko zein ordutan hartuko zenuke?',
+      'Zuk zeuk prestatuko zenuke?',
+    ],
+    disney_characters: [
+      'Protagonista, laguntzailea ala gaiztoa?',
+      'Lagun gisa nahiko zenuke?',
+      'Gizakia da ala ez?',
+      'Zein abesti gogorarazten dizu?',
+    ],
+    disney_movies: [
+      'Gaur berriro ikusiko zenuke?',
+      'Barre ala negar eragiten dizu?',
+      'Zein pertsonaiak lapurtzen du protagonismoa?',
+      'Zenbat urte zenituen lehen aldiz ikusi zenuenean?',
+    ],
   },
 }

@@ -3,6 +3,7 @@ import { fireEvent, screen, within } from '@testing-library/react'
 import { renderWithProviders } from '../helpers/renderWithProviders'
 import { RevealScreen } from '../../src/presentation/screens/RevealScreen'
 import { useGame } from '../../src/presentation/state/useGame'
+import { lookupWordMedia } from '../../src/content/wordMedia'
 import type { GameState } from '../../src/presentation/state/gameReducer'
 import type { Assignment, GameConfig } from '../../src/domain/game/types'
 
@@ -73,19 +74,26 @@ describe('RevealScreen', () => {
     expect(screen.queryByText('Playa')).not.toBeInTheDocument()
   })
 
-  it('reveals the word for a crew player only while held', () => {
+  it('reveals the word, picture, and description for a crew player only while held', () => {
+    const media = lookupWordMedia('places', 'Playa')!
     render(0)
     const card = screen.getByTestId('reveal-card')
 
     fireEvent.pointerDown(card)
     expect(within(card).getByText('Playa')).toBeInTheDocument()
     expect(within(card).getByText(/you are crew/i)).toBeInTheDocument()
+    const img = within(card).getByRole('img', { name: 'Playa' })
+    expect(img).toHaveAttribute('src', media.imageUrl)
+    expect(within(card).getByText(media.description)).toBeInTheDocument()
 
     fireEvent.pointerUp(card)
     expect(screen.queryByText('Playa')).not.toBeInTheDocument()
+    expect(within(card).queryByRole('img')).not.toBeInTheDocument()
+    expect(within(card).queryByText(media.description)).not.toBeInTheDocument()
   })
 
-  it('reveals impostor role, the word hint, and other impostors', () => {
+  it('reveals impostor role, the word hint, and other impostors without leaking picture or description', () => {
+    const media = lookupWordMedia('places', 'Playa')!
     render(1) // Ben is an impostor
     const card = screen.getByTestId('reveal-card')
 
@@ -94,6 +102,19 @@ describe('RevealScreen', () => {
     expect(within(card).getByText('Tiempo')).toBeInTheDocument()
     // other impostor (Cleo) is shown, current impostor (Ben) is not listed as "other"
     expect(within(card).getByText(/cleo/i)).toBeInTheDocument()
+    expect(within(card).queryByRole('img')).not.toBeInTheDocument()
+    expect(within(card).queryByText(media.description)).not.toBeInTheDocument()
+  })
+
+  it('falls back to the neutral placeholder if the word picture fails to load', () => {
+    render(0)
+    const card = screen.getByTestId('reveal-card')
+
+    fireEvent.pointerDown(card)
+    const img = within(card).getByRole('img', { name: 'Playa' })
+    fireEvent.error(img)
+    expect(within(card).queryByRole('img')).not.toBeInTheDocument()
+    expect(within(card).getByText('Playa')).toBeInTheDocument()
   })
 
   it('gives crew and impostors the exact same card so nobody reads it from afar', () => {

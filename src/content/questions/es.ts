@@ -94,5 +94,23 @@ export const es: QuestionSet = {
       '¿Te disfrazas o te arreglas para ello?',
       '¿Es más de familia o de amigos?',
     ],
+    moroccan_cuisine: [
+      '¿Dulce o salado?',
+      '¿Se comparte de un mismo plato?',
+      '¿A qué hora del día lo tomarías?',
+      '¿Lo cocinarías tú?',
+    ],
+    disney_characters: [
+      '¿Protagonista, acompañante o villano?',
+      '¿Lo querrías como amigo?',
+      '¿Es humano o no?',
+      '¿Qué canción te recuerda a él?',
+    ],
+    disney_movies: [
+      '¿La volverías a ver hoy?',
+      '¿Te hace reír o llorar?',
+      '¿Qué personaje se roba el protagonismo?',
+      '¿Qué edad tenías cuando la viste por primera vez?',
+    ],
   },
 }

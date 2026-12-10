@@ -59,7 +59,10 @@
     "sports": "Sports",
     "jobs": "Jobs",
     "clothes": "Clothes",
-    "festivities": "Festivities"
+    "festivities": "Festivities",
+    "moroccan_cuisine": "Moroccan cuisine",
+    "disney_characters": "Disney characters",
+    "disney_movies": "Disney movies"
   },
   "reveal": {
     "passTo": "Pass the phone to {{name}}",

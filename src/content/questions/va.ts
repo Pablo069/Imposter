@@ -89,5 +89,23 @@ export const va: QuestionSet = {
       "Et disfresses o t'arregles per a l'ocasió?",
       "És més de família o d'amics?",
     ],
+    moroccan_cuisine: [
+      'Dolç o salat?',
+      'Es compartix en un mateix plat?',
+      'A quina hora del dia ho menjaries?',
+      'Ho cuinaries tu?',
+    ],
+    disney_characters: [
+      'Protagonista, company o roín?',
+      'El voldries com a amic?',
+      'És humà o no?',
+      'Quina cançó te el recorda?',
+    ],
+    disney_movies: [
+      'La tornaries a vore hui?',
+      'Et fa riure o plorar?',
+      'Quin personatge roba el protagonisme?',
+      'Quina edat tenies quan la vas vore per primera vegada?',
+    ],
   },
 }

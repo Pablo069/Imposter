@@ -59,7 +59,10 @@
     "sports": "Esports",
     "jobs": "Professions",
     "clothes": "Roba i complements",
-    "festivities": "Festes i tradicions"
+    "festivities": "Festes i tradicions",
+    "moroccan_cuisine": "Cuina marroquina",
+    "disney_characters": "Personatges Disney",
+    "disney_movies": "Pel·lícules Disney"
   },
   "reveal": {
     "passTo": "Passa el mòbil a {{name}}",

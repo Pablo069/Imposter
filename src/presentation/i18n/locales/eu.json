@@ -59,7 +59,10 @@
     "sports": "Kirolak",
     "jobs": "Lanbideak",
     "clothes": "Arropa eta osagarriak",
-    "festivities": "Jaiak eta ohiturak"
+    "festivities": "Jaiak eta ohiturak",
+    "moroccan_cuisine": "Marokoko sukaldaritza",
+    "disney_characters": "Disney pertsonaiak",
+    "disney_movies": "Disney filmak"
   },
   "reveal": {
     "passTo": "Pasatu mugikorra {{name}}(r)i",

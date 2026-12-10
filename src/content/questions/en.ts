@@ -95,6 +95,24 @@ export const en: QuestionSet = {
       'Do you dress up for it?',
       'Is it more of a family or a friends thing?',
     ],
+    moroccan_cuisine: [
+      'Sweet or savoury?',
+      'Would you share it from one big dish?',
+      'At what time of day would you have it?',
+      'Would you cook it yourself?',
+    ],
+    disney_characters: [
+      'Hero, sidekick or villain?',
+      'Would you want them as a friend?',
+      'Are they human or not?',
+      'Which song reminds you of them?',
+    ],
+    disney_movies: [
+      'Would you watch it again today?',
+      'Does it make you laugh or cry?',
+      'Which character steals the show?',
+      'How old were you when you first saw it?',
+    ],
   },
   byWord: enByWord,
 }

@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest'
 import { fireEvent, screen, within } from '@testing-library/react'
 import { renderWithProviders } from '../helpers/renderWithProviders'
 import { RoundScreen } from '../../src/presentation/screens/RoundScreen'
+import { lookupWordMedia } from '../../src/content/wordMedia'
 import type { GameState } from '../../src/presentation/state/gameReducer'
 import type { Assignment, GameConfig } from '../../src/domain/game/types'
 
@@ -72,24 +73,31 @@ describe('peeking at your own card during the round', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
   })
 
-  it('shows the crew word only while the card is held', () => {
+  it('shows the crew word, picture, and description only while the card is held', () => {
+    const media = lookupWordMedia('places', 'Playa')!
     open('Ana')
     const card = confirm()
     expect(screen.queryByText('Playa')).not.toBeInTheDocument()
 
     fireEvent.pointerDown(card)
     expect(within(card).getByText('Playa')).toBeInTheDocument()
+    expect(within(card).getByRole('img', { name: 'Playa' })).toHaveAttribute('src', media.imageUrl)
+    expect(within(card).getByText(media.description)).toBeInTheDocument()
     fireEvent.pointerUp(card)
     expect(screen.queryByText('Playa')).not.toBeInTheDocument()
+    expect(within(card).queryByRole('img')).not.toBeInTheDocument()
   })
 
-  it('shows an impostor their title and clue, never the word', () => {
+  it('shows an impostor their title and clue, never the word, picture, or description', () => {
+    const media = lookupWordMedia('places', 'Playa')!
     open('Ben')
     const card = confirm()
     fireEvent.pointerDown(card)
     expect(within(card).getByText(/you are the impostor/i)).toBeInTheDocument()
     expect(within(card).getByText('Tiempo')).toBeInTheDocument()
     expect(screen.queryByText('Playa')).not.toBeInTheDocument()
+    expect(within(card).queryByRole('img')).not.toBeInTheDocument()
+    expect(within(card).queryByText(media.description)).not.toBeInTheDocument()
   })
 
   it('closes the card with Done', () => {

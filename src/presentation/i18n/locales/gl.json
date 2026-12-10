@@ -59,7 +59,10 @@
     "sports": "Deportes",
     "jobs": "Profesións",
     "clothes": "Roupa e complementos",
-    "festivities": "Festas e tradicións"
+    "festivities": "Festas e tradicións",
+    "moroccan_cuisine": "Cociña marroquí",
+    "disney_characters": "Personaxes Disney",
+    "disney_movies": "Películas Disney"
   },
   "reveal": {
     "passTo": "Pásalle o móbil a {{name}}",

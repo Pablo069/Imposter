@@ -11,6 +11,9 @@ import { sports } from './categories/sports'
 import { jobs } from './categories/jobs'
 import { clothes } from './categories/clothes'
 import { festivities } from './categories/festivities'
+import { moroccan_cuisine } from './categories/moroccan_cuisine'
+import { disney_characters } from './categories/disney_characters'
+import { disney_movies } from './categories/disney_movies'
 
 export const categoryIds = [
   'home',
@@ -25,6 +28,9 @@ export const categoryIds = [
   'jobs',
   'clothes',
   'festivities',
+  'moroccan_cuisine',
+  'disney_characters',
+  'disney_movies',
 ] as const
 
 export const categoryData: CategoryData = {
@@ -40,4 +46,7 @@ export const categoryData: CategoryData = {
   jobs,
   clothes,
   festivities,
+  moroccan_cuisine,
+  disney_characters,
+  disney_movies,
 }

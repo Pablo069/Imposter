@@ -84,5 +84,23 @@ export const gl: QuestionSet = {
       'Disfrázaste ou arránxaste para iso?',
       'É máis de familia ou de amigos?',
     ],
+    moroccan_cuisine: [
+      'Doce ou salgado?',
+      'Compártese nun mesmo prato?',
+      'A que hora do día o tomarías?',
+      'Cociñaríalo ti?',
+    ],
+    disney_characters: [
+      'Protagonista, compañeiro ou vilán?',
+      'Quereríalo como amigo?',
+      'É humano ou non?',
+      'Que canción che lembra a el?',
+    ],
+    disney_movies: [
+      'Volveríala ver hoxe?',
+      'Faiche rir ou chorar?',
+      'Que personaxe rouba o protagonismo?',
+      'Que idade tiñas cando a viches por primeira vez?',
+    ],
   },
 }

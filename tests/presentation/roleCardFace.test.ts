@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { TFunction } from 'i18next'
 import type { Assignment, Player } from '../../src/domain/game/types'
+import { lookupWordMedia } from '../../src/content/wordMedia'
 import { roleCardFace } from '../../src/presentation/components/roleCardFace'
 
 const t = ((key: string, options?: { names: string }) =>
@@ -80,5 +81,42 @@ describe('roleCardFace', () => {
       display,
       support,
     })
+  })
+
+  it('attaches picture and description for crew on bundled words (including across locales) and never for impostors', () => {
+    const beachMedia = lookupWordMedia('places', 'Beach')!
+    expect(beachMedia).not.toBeNull()
+
+    const enAssignment: Assignment = {
+      players: [crew, withClue],
+      word: 'Beach',
+      categoryId: 'places',
+      impostorIds: ['a'],
+    }
+    expect(roleCardFace(crew, enAssignment, false, t)).toEqual({
+      title: 'reveal.crew',
+      display: 'Beach',
+      support: 'reveal.crewHint',
+      imageUrl: beachMedia.imageUrl,
+      description: beachMedia.description,
+    })
+
+    const esAssignment: Assignment = { ...enAssignment, word: 'Playa' }
+    expect(roleCardFace(crew, esAssignment, false, t)).toEqual({
+      title: 'reveal.crew',
+      display: 'Playa',
+      support: 'reveal.crewHint',
+      imageUrl: beachMedia.imageUrl,
+      description: beachMedia.description,
+    })
+
+    const impostorFace = roleCardFace(withClue, enAssignment, false, t)
+    expect(impostorFace).toEqual({
+      title: 'reveal.impostor',
+      display: 'Sol',
+      support: 'reveal.clueHint',
+    })
+    expect(impostorFace.imageUrl).toBeUndefined()
+    expect(impostorFace.description).toBeUndefined()
   })
 })
